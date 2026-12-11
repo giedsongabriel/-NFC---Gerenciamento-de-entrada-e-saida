@@ -1,5 +1,5 @@
 
-const banco = require("../api/banco");
+const banco = require("../lib/banco");
 
 async function criarTabelas() {
     try {
