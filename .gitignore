@@ -1,0 +1,11 @@
+# Credenciais
+.env
+.env.local
+.env.*.local
+
+# Dependências do Node.js
+node_modules/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db

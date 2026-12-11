@@ -1,0 +1,297 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Controle Escolar · NITE²</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+    <!-- MENU LATERAL -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-badge">
+                NITE<sup>2</sup>
+            </div>
+
+            <div>
+                <h2>Controle Escolar</h2>
+                <span>Acesso & Monitoramento</span>
+            </div>
+        </div>
+
+        <div class="menu-label">MENU PRINCIPAL</div>
+
+        <nav>
+            <a href="index.html" class="menu-item active">
+                <i class="fa-solid fa-chart-pie"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="alunos.html" class="menu-item">
+                <i class="fa-solid fa-user-graduate"></i>
+                <span>Alunos</span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                <span>Movimentações</span>
+            </a>
+
+            <a href="#" class="menu-item">
+                <i class="fa-solid fa-wifi"></i>
+                <span>Estação RFID</span>
+            </a>
+        </nav>
+
+        <div class="menu-label settings-label">SISTEMA</div>
+
+        <nav>
+            <a href="#" class="menu-item">
+                <i class="fa-solid fa-gear"></i>
+                <span>Configurações</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <span class="status-dot online"></span>
+            <span>Sistema ativo</span>
+            <span class="version">NITE² · v1.0</span>
+        </div>
+
+    </aside>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Dashboard</h1>
+                <p>Monitoramento de fluxo escolar em tempo real</p>
+            </div>
+
+            <div class="user-area">
+                <div class="user-icon">
+                    <i class="fa-solid fa-user-shield"></i>
+                </div>
+
+                <div>
+                    <strong>Administrador</strong>
+                    <span>Coordenação · NITE²</span>
+                </div>
+            </div>
+        </header>
+
+
+        <!-- BANNER DE BOAS-VINDAS -->
+        <section class="welcome">
+
+            <div class="welcome-content">
+
+                <span class="welcome-tag">
+                    <i class="fa-solid fa-microchip"></i>
+                    NITE² · TECNOLOGIA EDUCACIONAL
+                </span>
+
+                <h2>Bem-vindo ao Controle Escolar</h2>
+
+                <p>
+                    Acompanhe as entradas e saídas dos estudantes
+                    com identificação automatizada via RFID.
+                </p>
+
+            </div>
+
+            <div class="welcome-brand">
+                <div class="welcome-logo-fallback">
+                    <span class="logo-letters">NITE<sup>2</sup></span>
+                    <small>INOVAÇÃO & TECNOLOGIA</small>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- INDICADORES -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span>Total de alunos</span>
+
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+                </div>
+
+                <h2 id="total-alunos">—</h2>
+
+                <small>Alunos cadastrados no sistema</small>
+            </div>
+
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span>Fora da escola</span>
+
+                    <div class="stat-icon warning">
+                        <i class="fa-solid fa-user-minus"></i>
+                    </div>
+                </div>
+
+                <h2 id="alunos-fora">—</h2>
+
+                <small>Alunos com saída registrada</small>
+            </div>
+
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span>Movimentações hoje</span>
+
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                    </div>
+                </div>
+
+                <h2 id="movimentacoes-hoje">—</h2>
+
+                <small>Leituras registradas hoje</small>
+            </div>
+
+        </section>
+
+
+        <!-- CONTEÚDO INFERIOR -->
+        <section class="content-grid">
+
+            <!-- LOG DE MOVIMENTAÇÕES -->
+            <div class="panel">
+
+                <div class="panel-header">
+
+                    <div>
+                        <h3>Movimentações recentes</h3>
+                        <p>Últimos registros capturados na portaria</p>
+                    </div>
+
+                    <a href="#">
+                        Ver histórico
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>ALUNO</th>
+                                <th>TURMA</th>
+                                <th>TIPO</th>
+                                <th>HORÁRIO</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="tabela-movimentacoes">
+
+                            <tr>
+                                <td colspan="4" style="text-align: center;">
+                                    Carregando movimentações...
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+
+            <!-- ESTAÇÃO RFID -->
+            <div class="panel station-panel">
+
+                <div class="panel-header">
+
+                    <div>
+                        <h3>Estação RFID</h3>
+                        <p>Hardware de leitura · Portaria</p>
+                    </div>
+
+                    <div class="signal-badge offline">
+                        <i class="fa-solid fa-wifi"></i>
+                    </div>
+
+                </div>
+
+
+                <div class="station-status">
+
+                    <div class="station-icon">
+                        <i class="fa-solid fa-id-card"></i>
+                    </div>
+
+                    <h3>Aguardando conexão</h3>
+
+                    <p>
+                        O módulo leitor RFID ainda não estabeleceu
+                        comunicação com o servidor.
+                    </p>
+
+                </div>
+
+
+                <div class="station-footer">
+
+                    <span>
+                        <i class="fa-solid fa-microchip"></i>
+                        Controlador ESP32
+                    </span>
+
+                    <span class="status-pill offline">
+                        <i class="fa-solid fa-circle"></i>
+                        Desconectado
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RODAPÉ -->
+        <footer>
+            <strong>Controle Escolar</strong> ·
+            Desenvolvido pelo <strong>NITE²</strong> —
+            Núcleo de Inovação, Tecnologias Exponenciais e Empreendedorismo
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>
