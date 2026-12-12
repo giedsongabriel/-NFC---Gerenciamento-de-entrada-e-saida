@@ -40,7 +40,6 @@
         <div class="menu-label">MENU PRINCIPAL</div>
 
         <nav>
-
             <a href="index.html" class="menu-item">
                 <i class="fa-solid fa-chart-pie"></i>
                 <span>Dashboard</span>
@@ -60,7 +59,6 @@
                 <i class="fa-solid fa-wifi"></i>
                 <span>Estação RFID</span>
             </a>
-
         </nav>
 
         <div class="menu-label settings-label">SISTEMA</div>
@@ -92,17 +90,102 @@
         </header>
 
 
+        <!-- MODAL DE CADASTRO E EDIÇÃO -->
+        <div class="modal-overlay" id="modal-cadastro">
+
+            <div class="modal">
+
+                <div class="modal-header">
+                    <div>
+                        <h3 id="titulo-modal">Cadastrar aluno</h3>
+                        <p id="descricao-modal">
+                            Preencha os dados do novo aluno.
+                        </p>
+                    </div>
+
+                    <button type="button" id="btn-fechar-modal">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+
+                <form id="form-cadastro-aluno">
+
+                    <div class="form-group">
+                        <label for="nome-completo">Nome completo</label>
+
+                        <input
+                            type="text"
+                            id="nome-completo"
+                            placeholder="Digite o nome do aluno"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="turma">Turma</label>
+
+                        <input
+                            type="text"
+                            id="turma"
+                            placeholder="Ex.: 1º A"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="codigo-acesso">Código do cartão RFID</label>
+
+                        <input
+                            type="text"
+                            id="codigo-acesso"
+                            placeholder="Aproxime ou informe o código do cartão"
+                            required
+                        >
+                    </div>
+
+                    <div class="modal-actions">
+
+                        <button type="button" id="btn-cancelar-cadastro">
+                            Cancelar
+                        </button>
+
+                        <button type="submit" id="btn-salvar-aluno">
+                            <i class="fa-solid fa-floppy-disk"></i>
+                            Salvar aluno
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+
         <!-- TABELA DE ALUNOS -->
         <section class="panel">
 
             <div class="panel-header">
+
                 <div>
                     <h3>Alunos cadastrados</h3>
                     <p>Dados consultados diretamente do banco de dados.</p>
                 </div>
 
-                <span id="total-registros">Carregando...</span>
+                <div class="panel-actions">
+
+                    <span id="total-registros">Carregando...</span>
+
+                    <button type="button" id="btn-cadastrar-aluno">
+                        <i class="fa-solid fa-plus"></i>
+                        Cadastrar aluno
+                    </button>
+
+                </div>
+
             </div>
+
 
             <div class="table-container">
 
@@ -114,13 +197,14 @@
                             <th>NOME</th>
                             <th>TURMA</th>
                             <th>CARTÃO RFID</th>
+                            <th>AÇÕES</th>
                         </tr>
                     </thead>
 
                     <tbody id="tabela-alunos">
 
                         <tr>
-                            <td colspan="4" style="text-align: center;">
+                            <td colspan="5" style="text-align: center;">
                                 Carregando alunos...
                             </td>
                         </tr>
@@ -132,6 +216,14 @@
             </div>
 
         </section>
+
+
+        <!-- RODAPÉ -->
+        <footer>
+            <strong>Controle Escolar</strong> ·
+            Desenvolvido pelo <strong>NITE²</strong> —
+            Núcleo de Inovação, Tecnologias Exponenciais e Empreendedorismo
+        </footer>
 
     </main>
 

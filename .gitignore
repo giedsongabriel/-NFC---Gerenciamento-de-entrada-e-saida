@@ -1,13 +1,14 @@
-# Credenciais
-.env
-.env.local
-.env.*.local
 
-# Dependências do Node.js
+# Variáveis de ambiente e credenciais
+.env
+.env.*
+
+# Dependências
 node_modules/
+
+# Configurações locais da Vercel
+.vercel/
 
 # Arquivos do sistema
 .DS_Store
 Thumbs.db
-.vercel
-.env*
