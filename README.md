@@ -54,7 +54,7 @@ Entre na pasta do projeto:
 cd NOME_DO_PROJETO
 ```
 
-Instale as dependências:
+Instale as dependências: (Requer Node.js instalado)
 
 ```bash
 npm install
